@@ -158,6 +158,15 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
+### Output (DVE Waveforms)
+**Half Adder (`A`, `B`, `Sum`, `Carry`):**
+
+![Half Adder DVE Waveform](dve_half_adder.png)
+
+**Half Subtractor (`A`, `B`, `Diff`, `Borrow`):**
+
+![Half Subtractor DVE Waveform](dve_half_subtractor.png)
+
 ### Viva-Voce Questions
 1. What is a Half Adder, and what are its limitations compared to a Full Adder?
 2. What is a Half Subtractor, and what does the Borrow output signify?
